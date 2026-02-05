@@ -74,6 +74,18 @@
   animation: gradient-move 6s ease infinite;
 }
 
+.bg-contrast-animated {
+  background: linear-gradient(
+    90deg, 
+    #ff0080, 
+    #ff8c00, 
+    #40e0d0, 
+    #ff0080
+  );
+  background-size: 200% auto;
+  animation: gradient-move 3s linear infinite;
+}
+
 .glass-morphism {
   background: rgba(255, 255, 255, 0.7);
   backdrop-filter: blur(10px);
