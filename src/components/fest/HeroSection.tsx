@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -65,7 +64,7 @@ export function HeroSection({ settings, onUpdate }: HeroSectionProps) {
           </div>
         ) : (
           <div className="relative group inline-block">
-            <h1 className="text-5xl md:text-8xl font-black text-transparent bg-clip-text bg-fest-gradient animate-live-glow uppercase tracking-tighter py-2">
+            <h1 className="text-6xl md:text-9xl font-black text-transparent bg-clip-text bg-fest-gradient animate-live-glow uppercase tracking-tighter py-4 leading-[1.1] text-stroke-accent">
               {settings.eventName}
             </h1>
             {onUpdate && (
