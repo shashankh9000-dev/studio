@@ -64,7 +64,7 @@ export function HeroSection({ settings, onUpdate }: HeroSectionProps) {
           </div>
         ) : (
           <div className="relative group inline-block">
-            <h1 className="text-6xl md:text-9xl font-black text-transparent bg-clip-text bg-contrast-animated animate-live-glow uppercase tracking-tighter py-4 leading-[1.1]">
+            <h1 className="text-6xl md:text-9xl font-black text-accent animate-live-glow uppercase tracking-tighter py-4 leading-[1.1]">
               {settings.eventName}
             </h1>
             {onUpdate && (
