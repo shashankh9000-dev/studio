@@ -72,14 +72,6 @@ export function Header({ settings, onUpdate }: HeaderProps) {
           )}
         </div>
       </div>
-
-      <nav className="hidden md:flex items-center gap-6">
-        {['Teams', 'Points', 'Rankings', 'Schedule'].map(item => (
-          <a key={item} href={`#${item.toLowerCase()}`} className="text-sm font-bold uppercase tracking-wider hover:text-primary transition-colors">
-            {item}
-          </a>
-        ))}
-      </nav>
     </header>
   );
 }
