@@ -62,6 +62,26 @@
   animation: live-glow 4s ease-in-out infinite;
 }
 
+.animate-text-festive {
+  background: linear-gradient(
+    to right, 
+    hsl(var(--primary)), 
+    #ff00ff, 
+    hsl(var(--accent)), 
+    #00d4ff,
+    hsl(var(--primary))
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradient-move 3s linear infinite, live-glow 4s ease-in-out infinite;
+}
+
+.font-festive {
+  font-family: 'Righteous', cursive;
+}
+
 .bg-fest-gradient {
   background: linear-gradient(
     270deg, 
