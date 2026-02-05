@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "fest-hero",
+      "description": "Abstract vibrant celebration background",
+      "imageUrl": "https://images.unsplash.com/photo-1764131627889-3e448c1ce06f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx2aWJyYW50JTIwY2VsZWJyYXRpb258ZW58MHx8fHwxNzcwMjI2MTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vibrant celebration"
+    },
+    {
+      "id": "college-logo",
+      "description": "Generic college emblem logo",
+      "imageUrl": "https://images.unsplash.com/photo-1728206313441-281ef4ea5d62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dW5pdmVyc2l0eSUyMGxvZ298ZW58MHx8fHwxNzcwMjcxNTEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "university logo"
+    },
+    {
+      "id": "fest-logo",
+      "description": "Big vibrant festival logo",
+      "imageUrl": "https://images.unsplash.com/photo-1760386129113-6e20e3b59731?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmZXN0aXZhbCUyMGxvZ298ZW58MHx8fHwxNzcwMzAxMTgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "festival logo"
+    },
+    {
+      "id": "team-logo",
+      "description": "Team mascot or symbol",
+      "imageUrl": "https://images.unsplash.com/photo-1770140328899-d7201ebb8c8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYXNjb3QlMjBsb2dvfGVufDB8fHx8MTc3MDMwNzgzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mascot logo"
+    }
+  ]
 }
