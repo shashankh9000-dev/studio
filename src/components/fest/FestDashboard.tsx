@@ -12,7 +12,7 @@ import { RankingSection } from "./RankingSection";
 import { ScheduleSection } from "./ScheduleSection";
 import { FooterSection } from "./FooterSection";
 import { Button } from "@/components/ui/button";
-import { LogOut, ShieldCheck } from "lucide-react";
+import { LogOut } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 interface FestDashboardProps {
@@ -148,14 +148,6 @@ export function FestDashboard({ user, onLogout }: FestDashboardProps) {
       </main>
 
       <FooterSection settings={settings} onUpdate={user.isAdmin ? updateSettings : undefined} />
-
-      {/* Admin Floating indicator */}
-      {user.isAdmin && (
-        <div className="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-accent text-white px-4 py-2 rounded-full shadow-2xl animate-fade-in border-2 border-primary/20">
-          <ShieldCheck className="w-5 h-5" />
-          <span className="font-bold text-sm">Admin Access</span>
-        </div>
-      )}
 
       {/* Logout button */}
       <div className="fixed top-24 right-6 z-50">
